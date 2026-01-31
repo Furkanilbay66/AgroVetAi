@@ -1,0 +1,7 @@
+{
+  "name": "AgroVet AI - Bitki ve Hayvan Hastalıkları Teşhisi",
+  "description": "Bitki ve hayvan hastalıklarının erken teşhisi için yapay zeka destekli analiz sistemi.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
